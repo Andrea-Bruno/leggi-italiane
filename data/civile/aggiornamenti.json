@@ -1,7 +1,7 @@
 {
   "schema": "leggi-italiane/aggiornamenti@1",
   "codice": "civile",
-  "aggiornato_al": "2026-12-06",
+  "aggiornato_al": "2026-12-07",
   "eventi": [
     {
       "data_gazzetta": "1944-02-09",
@@ -17379,16 +17379,16 @@
         {
           "azione": "illegittimita_costituzionale",
           "articoli": [
-            "2751-bis"
+            "1"
           ],
-          "descrizione": "ha dichiarato l'illegittimità costituzionale dell'art. 2751-bis, comma 1, numero 3)."
+          "descrizione": "ha dichiarato l'illegittimità costituzionale dell'art. 1, comma 474 della L. 27 dicembre 2017, n. 205 (in S.O. n. 62 relativo alla G.U. 29/12/2017, n. 302)."
         }
       ]
     },
     {
       "data_gazzetta": null,
       "atti": [
-        "ha dichiarato l'illegittimità costituzionale dell'art. 1, comma 474 della L. 27 dicembre 2017, n. 205 (in S.O. n. 62 relativo alla G.U. 29/12/2017, n. 302)."
+        "ha dichiarato l'illegittimità costituzionale dell'art. 2751-bis, comma 1, numero 3)."
       ],
       "effetti": []
     },
