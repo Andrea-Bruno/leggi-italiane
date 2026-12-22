@@ -1,7 +1,7 @@
 {
   "schema": "leggi-italiane/aggiornamenti@1",
   "codice": "civile",
-  "aggiornato_al": "2026-12-20",
+  "aggiornato_al": "2026-12-22",
   "eventi": [
     {
       "data_gazzetta": "1944-02-09",
@@ -18681,21 +18681,7 @@
     {
       "data_gazzetta": null,
       "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-ter."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-quater."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-quinquies."
+        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-novies."
       ],
       "effetti": []
     },
@@ -18709,7 +18695,21 @@
     {
       "data_gazzetta": null,
       "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-novies."
+        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-quinquies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-quater."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera u)) l'introduzione dell'art. 2396-ter."
       ],
       "effetti": []
     },
@@ -18772,105 +18772,7 @@
     {
       "data_gazzetta": null,
       "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera pp)) la modifica dell'art. 2409-duodecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera qq)) l'introduzione dell'art. 2409-duodecies.1."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera rr)) la modifica dell'art. 2409-terdecies, comma 1 alinea, l'abrogazione delle lettere c) e) ed f) dell'art. 2409-terdecies, comma 1 e l'introduzione di un comma dopo il quarto all'art. 2409-terdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera ss)) l'introduzione dell'art. 2409-terdecies.1."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera tt)) la modifica dell'art. 2409-quaterdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera zz)) l'abrogazione dell'art. 2409-sexiesdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera aaa)) la modifica dell'art. 2409-septiesdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera bbb)) l'introduzione dell'art. 2409-septiesdecies.1."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera bbb)) l'introduzione dell'art. 2409-septiesdecies.2."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera ccc)) la modifica dell'art. 2409-octiesdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera ddd)) la modifica dell'art. 2409-noviesdecies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera hh)) l'abrogazione del comma 1 dell'art. 2409-bis."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera ll)) l'abrogazione dell'art. 2409-octies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera mm)) la modifica dell'art. 2409-novies."
-      ],
-      "effetti": []
-    },
-    {
-      "data_gazzetta": null,
-      "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera ff)) l'abrogazione dell'art. 2409."
+        "ha disposto (con l'art. 9, comma 1, lettera uu)) la modifica dell'art. 2409-quinquiesdecies, comma 1 e rubrica."
       ],
       "effetti": []
     },
@@ -18884,7 +18786,105 @@
     {
       "data_gazzetta": null,
       "atti": [
-        "ha disposto (con l'art. 9, comma 1, lettera uu)) la modifica dell'art. 2409-quinquiesdecies, comma 1 e rubrica."
+        "ha disposto (con l'art. 9, comma 1, lettera ff)) l'abrogazione dell'art. 2409."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera mm)) la modifica dell'art. 2409-novies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera ll)) l'abrogazione dell'art. 2409-octies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera hh)) l'abrogazione del comma 1 dell'art. 2409-bis."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera ddd)) la modifica dell'art. 2409-noviesdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera ccc)) la modifica dell'art. 2409-octiesdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera bbb)) l'introduzione dell'art. 2409-septiesdecies.2."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera bbb)) l'introduzione dell'art. 2409-septiesdecies.1."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera aaa)) la modifica dell'art. 2409-septiesdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera zz)) l'abrogazione dell'art. 2409-sexiesdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera tt)) la modifica dell'art. 2409-quaterdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera ss)) l'introduzione dell'art. 2409-terdecies.1."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera rr)) la modifica dell'art. 2409-terdecies, comma 1 alinea, l'abrogazione delle lettere c) e) ed f) dell'art. 2409-terdecies, comma 1 e l'introduzione di un comma dopo il quarto all'art. 2409-terdecies."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera qq)) l'introduzione dell'art. 2409-duodecies.1."
+      ],
+      "effetti": []
+    },
+    {
+      "data_gazzetta": null,
+      "atti": [
+        "ha disposto (con l'art. 9, comma 1, lettera pp)) la modifica dell'art. 2409-duodecies."
       ],
       "effetti": []
     },
@@ -19009,6 +19009,21 @@
             "294"
           ],
           "descrizione": "ha dichiarato l'illegittimità costituzionale dell'art. 294, comma 2."
+        }
+      ]
+    },
+    {
+      "data_gazzetta": "2026-12-15",
+      "atti": [
+        "Il DECRETO 14 dicembre 2026 (in G.U. 15/12/2026, n.291)"
+      ],
+      "effetti": [
+        {
+          "azione": "modifica",
+          "articoli": [
+            "1284"
+          ],
+          "descrizione": "ha disposto (con l'art. 1, comma 1) la modifica dell'art. 1284 comma 1."
         }
       ]
     }
