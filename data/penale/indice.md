@@ -1,6 +1,6 @@
 # Codice penale — indice degli articoli
 
-Aggiornato al 2026-12-28. 1001 articoli. [Testo ufficiale](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398)
+Aggiornato al 2026-12-29. 1002 articoli. [Testo ufficiale](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398)
 
 | Articolo | Rubrica | Stato |
 | --- | --- | --- |
@@ -826,9 +826,10 @@ Aggiornato al 2026-12-28. 1001 articoli. [Testo ufficiale](https://www.normattiv
 | [609-sexies](codice/609-sexies.md) | Ignoranza dell'eta' della persona offesa | In vigore |
 | [609-septies](codice/609-septies.md) | Querela di parte | In vigore |
 | [609-octies](codice/609-octies.md) | Violenza sessuale di gruppo | Parzialmente inapplicabile |
-| [609-novies](codice/609-novies.md) | Pene accessorie ed altri effetti penali | In vigore |
+| [609-novies](codice/609-novies.md) | Pene accessorie ed altri effetti penali | Non piu' presente nella fonte |
 | [609-decies](codice/609-decies.md) | Comunicazione al tribunale per i minorenni | In vigore |
 | [609-duodecies](codice/609-duodecies.md) | Circostanze aggravanti | In vigore |
+| [609-nonies](codice/609-nonies.md) | Pene accessorie ed altri effetti penali | In vigore |
 | [609-undecies](codice/609-undecies.md) | Adescamento di minorenni | In vigore |
 | [610](codice/610.md) | Violenza privata | In vigore |
 | [611](codice/611.md) | Violenza o minaccia per costringere a commettere un reato | In vigore |

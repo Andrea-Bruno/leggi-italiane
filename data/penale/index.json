@@ -8,7 +8,7 @@
       "denominazione": "REGIO DECRETO 19 ottobre 1930, n. 1398",
       "urn": "urn:nir:stato:codice.penale:1930-10-19;1398",
       "urn_atto": "urn:nir:stato:regio.decreto:1930-10-19;1398",
-      "eli": "eli/id/1930/10/26/030U1398/CONSOLIDATED/20261228",
+      "eli": "eli/id/1930/10/26/030U1398/CONSOLIDATED/20261229",
       "codice_redazionale": "030U1398",
       "gazzetta": {
         "numero": 251,
@@ -18,17 +18,18 @@
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398"
     }
   },
-  "aggiornato_al": "2026-12-28",
+  "aggiornato_al": "2026-12-29",
   "conteggi": {
-    "totale": 1001,
+    "totale": 1002,
     "vigente": 809,
     "abrogato": 97,
     "dichiarato_incostituzionale": 9,
     "parzialmente_inapplicabile": 83,
-    "da_verificare": 3
+    "da_verificare": 3,
+    "assente_dalla_fonte": 1
   },
   "sezioni": {
-    "codice": 1001
+    "codice": 1002
   },
   "articoli": [
     {
@@ -5789,7 +5790,7 @@
       "numero": "609-novies",
       "rubrica": "Pene accessorie ed altri effetti penali",
       "sezione": "codice",
-      "stato": "vigente",
+      "stato": "assente_dalla_fonte",
       "percorso": "codice/609-novies"
     },
     {
@@ -5805,6 +5806,13 @@
       "sezione": "codice",
       "stato": "vigente",
       "percorso": "codice/609-duodecies"
+    },
+    {
+      "numero": "609-nonies",
+      "rubrica": "Pene accessorie ed altri effetti penali",
+      "sezione": "codice",
+      "stato": "vigente",
+      "percorso": "codice/609-nonies"
     },
     {
       "numero": "609-undecies",

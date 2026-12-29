@@ -8,7 +8,7 @@
       "denominazione": "REGIO DECRETO 16 marzo 1942, n. 262",
       "urn": "urn:nir:stato:codice.civile:1942-03-16;262",
       "urn_atto": "urn:nir:stato:regio.decreto:1942-03-16;262",
-      "eli": "eli/id/1942/04/04/042U0262/CONSOLIDATED/20261228",
+      "eli": "eli/id/1942/04/04/042U0262/CONSOLIDATED/20261229",
       "codice_redazionale": "042U0262",
       "gazzetta": {
         "numero": 79,
@@ -34,7 +34,7 @@
   },
   "testo": {
     "vigente": "Usucapione speciale per la piccola proprieta' rurale. La proprieta' dei fondi rustici con annessi fabbricati situati in comuni classificati montani dalla legge si acquista in virtu' del possesso continuato per quindici anni. Colui che acquista in buona fede da chi non e' proprietario, in forza di un titolo che sia idoneo a trasferire la proprieta' e che sia debitamente trascritto, un fondo rustico con annessi fabbricati, situati in comuni classificati montani dalla legge, ne compie l'usucapione in suo favore col decorso di cinque anni dalla data di trascrizione. La legge speciale stabilisce la procedura, le modalita' e le agevolazioni per la regolarizzazione del titolo di proprieta'. Le disposizioni di cui ai commi precedenti si applicano anche ai fondi rustici con annessi fabbricati, situati in comuni non classificati montani dalla legge, aventi un reddito non superiore ai limiti fissati dalla legge speciale.",
-    "con_marcatori": "Art. 1159. Usucapione speciale per la piccola proprieta' rurale. La proprieta' dei fondi rustici con annessi fabbricati situati in comuni classificati montani dalla legge si acquista in virtu' del possesso continuato per quindici anni. Colui che acquista in buona fede da chi non e' proprietario, in forza di un titolo che sia idoneo a trasferire la proprieta' e che sia debitamente trascritto, un fondo rustico con annessi fabbricati, situati in comuni classificati montani dalla legge, ne compie l'usucapione in suo favore col decorso di cinque anni dalla data di trascrizione. La legge speciale stabilisce la procedura, le modalita' e le agevolazioni per la regolarizzazione del titolo di proprieta'. Le disposizioni di cui ai commi precedenti si applicano anche ai fondi rustici con annessi fabbricati, situati in comuni non classificati montani dalla legge, aventi un reddito non superiore ai limiti fissati dalla legge speciale.(43)((96))",
+    "con_marcatori": "Art. 1159-bis. Usucapione speciale per la piccola proprieta' rurale. La proprieta' dei fondi rustici con annessi fabbricati situati in comuni classificati montani dalla legge si acquista in virtu' del possesso continuato per quindici anni. Colui che acquista in buona fede da chi non e' proprietario, in forza di un titolo che sia idoneo a trasferire la proprieta' e che sia debitamente trascritto, un fondo rustico con annessi fabbricati, situati in comuni classificati montani dalla legge, ne compie l'usucapione in suo favore col decorso di cinque anni dalla data di trascrizione. La legge speciale stabilisce la procedura, le modalita' e le agevolazioni per la regolarizzazione del titolo di proprieta'. Le disposizioni di cui ai commi precedenti si applicano anche ai fondi rustici con annessi fabbricati, situati in comuni non classificati montani dalla legge, aventi un reddito non superiore ai limiti fissati dalla legge speciale.(43)((96))",
     "caratteri": 923
   },
   "note": [
@@ -136,5 +136,5 @@
       "testo": "La L. 10 maggio 1976, n. 346, come modificata dalla L. 31 gennaio 1994, n. 97 ha disposto (con l'art. 2, comma 1) che \"Le disposizioni dell'articolo 1159-bis del codice civile si applicano ai fondi rustici con annessi fabbricati situati in comuni classificati montani ai sensi della legge 3 dicembre 1971, n. 1102, qualunque siano la loro estensione ed il loro reddito, nonche' ai fondi rustici con annessi fabbricati situati in comuni non classificati montani, quando il loro reddito dominicale iscritto in catasto ai sensi del regio decreto-legge 4 aprile 1939, n. 589, convertito nella legge 29 giugno 1939, n. 976, non supera complessivamente le lire 350.000\"."
     }
   ],
-  "impronta": "sha256:a80427d2042927b2015a481c2bed3b45b4f899455236b2f71faba1532e7d4056"
+  "impronta": "sha256:36d6427f8fffe0f756b3cb409689f1f9203dde72591808e8d25c620a3d5450c3"
 }

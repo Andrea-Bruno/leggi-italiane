@@ -25,10 +25,10 @@
     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398"
   },
   "stato": {
-    "codice": "vigente",
-    "inapplicabile": false,
-    "certezza": "alta",
-    "motivazione": "Nessuna abrogazione o dichiarazione di illegittimita' rilevata nelle note dell'articolo.",
+    "codice": "assente_dalla_fonte",
+    "inapplicabile": null,
+    "certezza": "bassa",
+    "motivazione": "L'articolo non compare piu' nell'export ufficiale: il file e' conservato con l'ultimo testo noto. Verificare su Normattiva.",
     "parti_non_applicabili": [],
     "elementi": []
   },
@@ -38,5 +38,5 @@
     "caratteri": 2382
   },
   "note": [],
-  "impronta": "sha256:ab3bcd9f7b663d0d8f993085ad7773ead837cf940b156cb67a2f74699e621eb4"
+  "impronta": "sha256:40344b399227b02734664c651017e035dadca411d851ae3048f7667bdd25f0a1"
 }

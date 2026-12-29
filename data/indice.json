@@ -1,12 +1,12 @@
 {
   "schema": "leggi-italiane/indici@1",
-  "aggiornato_al": "2026-12-28",
+  "aggiornato_al": "2026-12-29",
   "codici": [
     {
       "codice": "civile",
       "denominazione": "Codice civile",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.civile:1942-03-16;262",
-      "aggiornato_al": "2026-12-28",
+      "aggiornato_al": "2026-12-29",
       "articoli": 3281,
       "conteggi": {
         "totale": 3281,
@@ -22,15 +22,16 @@
       "codice": "penale",
       "denominazione": "Codice penale",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398",
-      "aggiornato_al": "2026-12-28",
+      "aggiornato_al": "2026-12-29",
       "articoli": 1001,
       "conteggi": {
-        "totale": 1001,
+        "totale": 1002,
         "vigente": 809,
         "parzialmente_inapplicabile": 83,
         "da_verificare": 3,
         "abrogato": 97,
-        "dichiarato_incostituzionale": 9
+        "dichiarato_incostituzionale": 9,
+        "assente_dalla_fonte": 1
       },
       "indice": "penale/index.json"
     }
